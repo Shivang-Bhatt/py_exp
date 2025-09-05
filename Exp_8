@@ -1,0 +1,74 @@
+import math as m
+
+# def add(a, b):
+    
+#     result = a + b
+    
+#     return result
+
+# import Exp_8 as addition
+
+# a = addition.add(4,5)
+
+# print(a)
+
+# import math as m
+
+# #Use math to get the pi Value
+
+# print("The Value of Pi is: ", m.pi)
+
+
+# from math import pi
+
+# #Use math to get the pi Value
+
+# print("The Value of Pi is: ", pi)
+
+# import math 
+# print(dir(m))
+
+# help('modules')
+
+# #Area of Circle
+
+# r = int(input("Enter the Value of r: "))
+# a = (math.pi * (r * r))
+# print(a)
+     
+# print (m.inf)
+# print (-m.inf)
+
+
+#-------------------------------------------------------------POST-LAB-------------------------------------------------------------
+#1
+# def radian(d):
+    
+#     return d * m.pi / 180
+
+# d = int(input("Enter the Value of Degree: "))
+
+# r = radian(d)
+
+# print("Radian is: ", r)
+
+
+#2
+# x = int(input("Enter the Value of x: "))
+
+# y = 6 * (x * x) + 4 * m.sin(x)
+
+# print(y)
+
+
+#3
+# x = m.pi
+
+# f_x = m.cos(2 * x)
+# f1_x = -2 * m.sin(2 * x)
+# f2_x = -4 * m.cos(2 * x)
+
+# print(f"f(x) = {f_x}")
+# print(f"f'(x) = {f1_x}")
+# print(f"f''(x) = {f2_x}")
+
